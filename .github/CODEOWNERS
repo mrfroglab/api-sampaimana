@@ -1,0 +1,7 @@
+# Require owner approval for CI/CD workflows, container definitions, and deploy scripts
+* @januarsyah901
+/.github/ @januarsyah901
+Dockerfile* @januarsyah901
+*compose*.yml @januarsyah901
+*compose*.yaml @januarsyah901
+/deploy/ @januarsyah901
